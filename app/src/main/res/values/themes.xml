@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SecureSMS" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- Actividad sin interfaz que copia el código y se cierra. -->
+    <style name="Theme.SecureSMS.Invisible" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

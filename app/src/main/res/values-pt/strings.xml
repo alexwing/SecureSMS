@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SecureSMS</string>
+
+    <!-- Notificações -->
+    <string name="channel_messages">Mensagens</string>
+    <string name="channel_messages_desc">SMS recebidos</string>
+    <string name="channel_codes">Códigos de verificação</string>
+    <string name="channel_codes_desc">SMS com um código de utilização única</string>
+    <string name="channel_status">Estado do envio</string>
+    <string name="notif_code_title">Código %1$s</string>
+    <string name="notif_copy_code">Copiar código</string>
+    <string name="notif_mark_read">Marcar como lida</string>
+    <string name="notif_hidden">Nova mensagem</string>
+    <string name="notif_mms_title">MMS recebido</string>
+    <string name="notif_mms_text">O SecureSMS não descarrega MMS (imagens, áudio ou mensagens de grupo). Peça ao remetente que o envie por outro meio.</string>
+    <string name="notif_send_failed">Não foi possível enviar o SMS para %1$s</string>
+    <string name="code_copied">Código %1$s copiado</string>
+
+    <!-- Comum -->
+    <string name="settings">Configurações</string>
+    <string name="back">Voltar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="close">Fechar</string>
+    <string name="copy">Copiar</string>
+    <string name="copy_text">Copiar texto</string>
+    <string name="copy_code">Copiar código</string>
+    <string name="send">Enviar</string>
+    <string name="send_failed">Não foi possível enviar</string>
+    <string name="unknown_contact">Desconhecido</string>
+    <string name="sim_label">SIM %1$d · %2$s</string>
+    <string name="clip_label_code">Código</string>
+    <string name="clip_label_link">Link</string>
+    <string name="clip_label_sms">SMS</string>
+
+    <!-- Lista de conversas -->
+    <string name="new_message_fab">Nova</string>
+    <string name="banner_default_title">O SecureSMS não é a sua app de SMS</string>
+    <string name="banner_default_text">Enquanto não for, outra app recebe os seus SMS e daqui não pode enviar. Defina-a como app predefinida para que todos os SMS cheguem só aqui.</string>
+    <string name="use_as_sms_app">Usar como app de SMS</string>
+    <string name="banner_perms_title">Faltam permissões</string>
+    <string name="banner_perms_text">Notificações (para avisar e copiar códigos), contactos (para mostrar nomes) e telefone (para escolher o SIM).</string>
+    <string name="grant">Conceder</string>
+    <string name="no_messages">Sem mensagens</string>
+    <string name="delete_conversation_title">Eliminar conversa?</string>
+    <string name="delete_conversation_text">Todos os SMS com %1$s serão eliminados. Esta ação não pode ser anulada.</string>
+
+    <!-- Conversa -->
+    <string name="reply_not_default">Defina o SecureSMS como a sua app de SMS para poder responder.</string>
+    <string name="reply_alphanumeric">Não é possível responder a remetentes com nome (%1$s).</string>
+    <string name="msg_sending">a enviar…</string>
+    <string name="msg_not_sent">não enviada</string>
+    <string name="message_title">Mensagem</string>
+    <string name="message_hint">Mensagem SMS</string>
+
+    <!-- Nova mensagem -->
+    <string name="new_message_title">Nova mensagem</string>
+    <string name="new_message_to">Para: nome ou número</string>
+    <string name="send_not_default">Defina o SecureSMS como a sua app de SMS para poder enviar.</string>
+    <string name="pick_contact">Escolha um contacto ou escreva um número.</string>
+    <string name="show_all_contacts">Ver todos os contactos</string>
+    <string name="no_contacts">Não há contactos com telefone, ou falta a permissão de contactos.</string>
+    <string name="no_match">Nenhum contacto corresponde.</string>
+
+    <!-- Configurações -->
+    <string name="not_default_title">Não é a app de SMS predefinida</string>
+    <string name="not_default_text">Os SMS continuam a chegar a outra app.</string>
+    <string name="auto_copy_title">Copiar códigos automaticamente</string>
+    <string name="auto_copy_desc">Quando chega um SMS com um código de verificação, é copiado para a área de transferência sem tocar em nada. Desativado, copia-se com um toque na notificação.</string>
+    <string name="images_title">Carregar imagens no visualizador de links</string>
+    <string name="images_desc">As imagens podem avisar o remetente de que abriu o link. Desativado por predefinição.</string>
+    <string name="protection_title">Como o SecureSMS o protege</string>
+    <string name="protection_links">• Os links nunca se abrem no navegador: mostram-se o domínio real e os avisos, e abrem-se num visualizador isolado, noutro processo, sem JavaScript, cookies, armazenamento nem transferências.</string>
+    <string name="protection_mms">• Os MMS não são descarregados.</string>
+    <string name="protection_lock">• No ecrã de bloqueio, as notificações não mostram o texto nem o código.</string>
+    <string name="protection_offline">• Sem cópia de segurança na nuvem e sem qualquer servidor: só o visualizador de links usa a Internet.</string>
+    <string name="protection_retriever">• As apps que leem o código de verificação por conta própria (API SMS Retriever da Google ou permissão de SMS) continuam a funcionar: o sistema entrega-lhes o SMS diretamente.</string>
+
+    <!-- Diálogo e visualizador de links -->
+    <string name="link_dialog_title">Abrir link?</string>
+    <string name="link_real_domain">Domínio real</string>
+    <string name="link_full">Link completo</string>
+    <string name="link_sandbox_note">Vai abrir-se num visualizador isolado, sem JavaScript, cookies nem transferências. Nunca introduza palavras-passe nem dados bancários a partir de um link recebido por SMS.</string>
+    <string name="link_open_no_js">Abrir sem JavaScript</string>
+    <string name="link_copied">Link copiado</string>
+    <string name="viewer_notice">Modo seguro: sem JavaScript, sem cookies, sem transferências. Algumas páginas não vão funcionar; não introduza dados pessoais.</string>
+    <string name="viewer_download_blocked">Transferência bloqueada</string>
+    <string name="viewer_scheme_blocked">Link %1$s: bloqueado</string>
+    <string name="viewer_ssl_blocked">Certificado inválido: página bloqueada</string>
+
+    <!-- Avisos sobre links -->
+    <string name="warning_http">Ligação não cifrada (http): qualquer pessoa na rede pode ver ou alterar a página.</string>
+    <string name="warning_punycode">O domínio usa carateres não latinos (%1$s). Pode imitar um domínio conhecido.</string>
+    <string name="warning_mixed_scripts">O domínio mistura alfabetos diferentes.</string>
+    <string name="warning_ip">O link aponta para um endereço IP, não para um domínio.</string>
+    <string name="warning_shortener">É um encurtador de links: não se sabe para onde leva até o abrir.</string>
+    <string name="warning_userinfo">O link contém \"@\" antes do domínio: o domínio real é %1$s.</string>
+    <string name="warning_port">Usa uma porta pouco habitual (%1$d).</string>
+    <string name="warning_subdomains">Domínio com muitos subdomínios: repare na parte final (%1$s).</string>
+    <string name="warning_tld">Terminação .%1$s, muito usada em burlas por SMS.</string>
+</resources>
